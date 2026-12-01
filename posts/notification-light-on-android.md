@@ -25,7 +25,7 @@ That's different from lighting up the whole screen or using a camera flash. A si
 
 ## How does Loomee help you tell alerts apart?
 
-Loomee lets you give different kinds of alerts their own light, so you can recognize what arrived without reading a notification. That is the Customize tab in the image above: missed calls, text messages, voicemail and email each get their own shape and style.
+Loomee lets you give different kinds of alerts their own light, so you can recognize what arrived without reading a notification. The screen above is the Customize tab: missed calls, text messages, voicemail and email each sit in their own tile with its own shape and style.
 
 You can choose from **6 shapes**: a dot, edge light, heart, stars, flower or butterfly. Set a colour from **12 options**, then pick from **14 styles** for the way it glows.
 
