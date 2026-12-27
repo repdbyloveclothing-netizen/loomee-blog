@@ -2,7 +2,7 @@
 title: "Notification Light on Android: How to Tell What Arrived Without Picking Up Your Phone"
 description: "A small glow on your locked screen tells you what arrived, without unlocking. How a notification light on Android works, what it costs you in battery, and why it never reads your texts."
 date: 2026-11-25
-updated: 2026-12-01
+updated: 2026-12-26
 image: https://play-lh.googleusercontent.com/OaCoJ2H7V6iWTAXig0k_dV4LcDlMFBDhGniITJpaC1revy7IpLyp-7HCZechFZ7-NXiO9RCx11KswQbGkbG2avA=w1080
 keywords: ["notification light android", "notification light app", "led notification app", "notification light"]
 ---
@@ -67,9 +67,9 @@ Loomee works on **Android 8.0 and newer**, but it does not work on Android Go. S
 
 To check your setup, open Loomee and tap **"Check my light."** It tests the light and flags a permission or battery-setting fix if one is needed. The app also has an **On/Off** switch, so you can pause the lights whenever you like.
 
-You can try Loomee free with the missed-call light in the standard red dot. The free version also includes brightness, quiet hours, Check my light and the On/Off switch.
+Loomee is free to download, and set-up includes a screen test so you can see the light on your phone first.
 
-Lifetime access is a **one-time purchase on Google Play**, no subscription and no sign-in. It unlocks lights for texts, voicemail, email and chats, up to 5 favourite contacts, every shape, colour, style and position, timing controls, and **"Light up when sound is off."** The purchase appears on your statement as **REPDBYLOVE**.
+Lifetime access is a **one-time purchase on Google Play**, no subscription and no sign-in. It turns on lights for missed calls, texts, voicemail, email and chats, up to 5 favourite contacts, every shape, colour, style and position, timing controls, and **"Light up when sound is off."** The purchase appears on your statement as **REPDBYLOVE**.
 
 ## A few quick questions
 
@@ -91,6 +91,6 @@ Tap **"Check my light"** in Loomee. It tests your setup and points out permissio
 
 ### Is Loomee free?
 
-Yes. The free version includes a missed-call light in the standard red dot, brightness, quiet hours, Check my light and the On/Off switch. A one-time purchase unlocks the other alert types and customization options.
+It's free to download, and set-up includes a screen test. The lights for your notifications come with Lifetime access, a one-time purchase with no subscription and no free trial.
 
-If you're tired of picking up your phone just to find out what buzzed, [try Loomee free on Google Play](https://play.google.com/store/apps/details?id=com.repdbylove.lumio). You can start with missed calls and see how a small light fits into your day.
+If you're tired of picking up your phone just to find out what buzzed, [get Loomee on Google Play](https://play.google.com/store/apps/details?id=com.repdbylove.lumio). You can start with missed calls and see how a small light fits into your day.

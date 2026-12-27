@@ -2,6 +2,7 @@
 title: "Flash notification on Android: a calmer way to see what arrived"
 description: "A flash notification blinks your camera or screen so you notice an alert. What it does well, where it falls short, and a calmer way to see what arrived."
 date: 2026-12-01
+updated: 2026-12-26
 image: https://play-lh.googleusercontent.com/4K3sbi63Jef7jfo1_OdHs4wUQmKtEfn86uGNC0ky-0U1qC3zkC5VO9_dXYJK6OTOdKAjbIXU-6exTB3XvqBQAqM=w1080
 keywords: ["flash notification", "screen flash notification", "flash notification app", "notification light android"]
 ---
@@ -56,7 +57,7 @@ That is the Customize tab in the app. Missed calls are set to a dot that pulses,
 
 ![Loomee colour picker showing twelve colours: white, red, orange, yellow, green, blue, purple, pink, teal, coral, magenta and lime](https://cdn.marblism.com/D-UVRGhqaoG.png)
 
-The light stays small, and Loomee stays dark during Do Not Disturb, quiet hours, calls and while you're using your phone. It closes when you unlock your phone. Brightness is included in the free version; the timing controls that decide where the light sits and how long it stays come with Lifetime access.
+The light stays small, and Loomee stays dark during Do Not Disturb, quiet hours, calls and while you're using your phone. It closes when you unlock your phone. With Lifetime access you also choose its brightness, where it sits and how long it stays.
 
 Loomee doesn't read your messages. It notices that a notification arrived and what kind it is; for favourite contacts, it can identify who it's from so it can show their chosen light. There's no account, no ads, no tracking, and nothing leaves your phone.
 
@@ -80,9 +81,9 @@ Loomee works on **Android 8.0 and newer** and is not for Android Go. Once instal
 
 The **On/Off** switch lets you pause the light whenever you want. You can also set **quiet hours** so Loomee stays dark at the times you choose. It also stays dark during Do Not Disturb, calls and while you're using your phone.
 
-The free version includes a missed-call light in the standard **red dot**, plus brightness, quiet hours, Check my light and the On/Off switch.
+Loomee is free to download, and set-up includes a screen test so you can see the light on your phone first.
 
-**Lifetime access** is a one-time purchase on Google Play, with no subscription and no sign-in. It unlocks lights for texts, voicemail, email and chats, up to 5 favourite contacts, every shape, colour, style, position and timing option, and **Light up when sound is off**. The purchase appears on statements as **REPDBYLOVE**.
+**Lifetime access** is a one-time purchase on Google Play, with no subscription and no sign-in. It turns on lights for missed calls, texts, voicemail, email and chats, up to 5 favourite contacts, every shape, colour, style, position and timing option, and **Light up when sound is off**. The purchase appears on statements as **REPDBYLOVE**.
 
 ## What else should you know about visual alerts?
 
@@ -96,7 +97,7 @@ No. It doesn't read message contents or show a message preview. Its light helps 
 
 ### Can I choose which alerts get a light?
 
-Yes. With Lifetime access you can set lights for missed calls, texts, voicemail, email and chats, and give up to 5 favourite contacts their own light. The free version covers the missed-call light in the standard red dot.
+Yes. With Lifetime access you can set lights for missed calls, texts, voicemail, email and chats, and give up to 5 favourite contacts their own light.
 
 ### Will Loomee light up during Do Not Disturb?
 
@@ -104,4 +105,4 @@ No. It stays dark during Do Not Disturb, quiet hours and calls, and while you're
 
 ### Can I try Loomee before buying Lifetime access?
 
-Yes. The free version includes the missed-call light in the standard red dot, brightness, quiet hours, Check my light and the On/Off switch. [Try Loomee free on Google Play](https://play.google.com/store/apps/details?id=com.repdbylove.lumio).
+There's no free trial, but you can see the light before you buy. Loomee is free to download, and set-up includes a screen test on your own phone. The lights for your notifications come with Lifetime access. [Get Loomee on Google Play](https://play.google.com/store/apps/details?id=com.repdbylove.lumio).
