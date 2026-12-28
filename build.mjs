@@ -31,6 +31,8 @@ const SITE_LANG = 'en';
 const OUT = process.env.OUT_DIR || '_site';
 const BASE_PATH = new URL(BASE_URL).pathname.replace(/\/$/, ''); // '/loomee-blog' or ''
 const PLAY = 'https://play.google.com/store/apps/details?id=com.repdbylove.lumio';
+// Clickfirst's counted link: opens the same Google Play page. For buttons and links people tap.
+const GET = 'https://clickfirst.app/go/loomee-0dc8';
 const SITE = 'https://repdbylove.com';
 const APP_PAGE = process.env.APP_PAGE || `${SITE}/loomee`;
 const CONTACT_PAGE = process.env.CONTACT_PAGE || `${APP_PAGE}/contact`;
@@ -294,7 +296,7 @@ function buildBody(html) {
 // ---- page shell --------------------------------------------------------------------------
 const LOGO = `<svg viewBox="18 18 72 72" aria-hidden="true"><defs><linearGradient id="lr" gradientUnits="userSpaceOnUse" x1="30" y1="30" x2="78" y2="80"><stop offset="0" stop-color="#9152F5"/><stop offset="1" stop-color="#29D9F5"/></linearGradient><linearGradient id="ll" gradientUnits="userSpaceOnUse" x1="47" y1="40" x2="63" y2="66"><stop offset="0" stop-color="#9D5FF8"/><stop offset="1" stop-color="#8744F6"/></linearGradient></defs><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M81.47,51.35A27.6,27.6 0,1 1,61.84 27.54" stroke="url(#lr)" stroke-width="5.1"/><path d="M67.9,34.4Q74.5,37.5 74.7,45.9M71.3,28.3Q80,31 81.5,42.5" stroke="#2ADFF5" stroke-width="3.2"/><path d="M47.2,40.5V65.4H62.8" stroke="url(#ll)" stroke-width="7.6"/></g></svg>`;
 const PLAY_ICON = `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5"/></svg>`;
-const NAV = (current) => `<header class="wrap hdr"><a class="brand" href="${BASE_PATH}/">${LOGO}Loomee <span>Blog</span></a><nav class="links" aria-label="Main"><a class="keep" href="${APP_PAGE}">Main</a><a href="${APP_PAGE}#lights">Lights</a><a href="${APP_PAGE}#price">Price</a><a class="keep" href="${BASE_PATH}/"${current ? ' aria-current="page"' : ''}>Blog</a><a class="keep" href="${CONTACT_PAGE}">Contact</a><a class="btn sm" href="${PLAY}" target="_blank" rel="noopener">${PLAY_ICON}Get it on Google Play</a></nav></header>`;
+const NAV = (current) => `<header class="wrap hdr"><a class="brand" href="${BASE_PATH}/">${LOGO}Loomee <span>Blog</span></a><nav class="links" aria-label="Main"><a class="keep" href="${APP_PAGE}">Main</a><a href="${APP_PAGE}#lights">Lights</a><a href="${APP_PAGE}#price">Price</a><a class="keep" href="${BASE_PATH}/"${current ? ' aria-current="page"' : ''}>Blog</a><a class="keep" href="${CONTACT_PAGE}">Contact</a><a class="btn sm" href="${GET}" target="_blank" rel="noopener">${PLAY_ICON}Get it on Google Play</a></nav></header>`;
 const FOOT = `<footer class="foot"><div class="wrap fwrap"><p>© ${new Date().getUTCFullYear()} REPDBYLOVE · Ontario, Canada</p><nav class="flinks" aria-label="Footer"><a href="${APP_PAGE}">Loomee</a><a href="${APP_PAGE}/guides">Guides</a><a href="${CONTACT_PAGE}">Contact</a><a href="${SITE}/loomee-privacy">Privacy policy</a><a href="${SITE}/loomee-terms">Terms of use</a><a href="mailto:info@repdbylove.com">info@repdbylove.com</a></nav></div></footer>`;
 
 // A row of little houses with some windows lit, under every page heading.
@@ -367,7 +369,7 @@ function indexPage(items) {
   });
 }
 
-const CTA = `<section class="cta" aria-labelledby="cta-h"><h2 id="cta-h">Bring back your notification light.</h2><p>A soft glow on your lock screen for calls, texts, email and chats. Six shapes, twelve colours, fourteen styles. Know what arrived without picking up your phone.</p><a class="btn" href="${PLAY}" target="_blank" rel="noopener">${PLAY_ICON}Get it on Google Play</a><small>Free to download · Lifetime access is a one-time purchase · No ads</small></section>`;
+const CTA = `<section class="cta" aria-labelledby="cta-h"><h2 id="cta-h">Bring back your notification light.</h2><p>A soft glow on your lock screen for calls, texts, email and chats. Six shapes, twelve colours, fourteen styles. Know what arrived without picking up your phone.</p><a class="btn" href="${GET}" target="_blank" rel="noopener">${PLAY_ICON}Get it on Google Play</a><small>Free to download · Lifetime access is a one-time purchase · No ads</small></section>`;
 
 function articlePage(a) {
   const canonical = `${BASE_URL}/${encodeURIComponent(a.slug)}/`;

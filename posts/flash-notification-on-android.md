@@ -105,4 +105,4 @@ No. It stays dark during Do Not Disturb, quiet hours and calls, and while you're
 
 ### Can I try Loomee before buying Lifetime access?
 
-There's no free trial, but you can see the light before you buy. Loomee is free to download, and set-up includes a screen test on your own phone. The lights for your notifications come with Lifetime access. [Get Loomee on Google Play](https://play.google.com/store/apps/details?id=com.repdbylove.lumio).
+There's no free trial, but you can see the light before you buy. Loomee is free to download, and set-up includes a screen test on your own phone. The lights for your notifications come with Lifetime access. [Get Loomee on Google Play](https://clickfirst.app/go/loomee-0dc8).

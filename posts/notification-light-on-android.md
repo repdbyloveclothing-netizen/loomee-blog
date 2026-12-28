@@ -93,4 +93,4 @@ Tap **"Check my light"** in Loomee. It tests your setup and points out permissio
 
 It's free to download, and set-up includes a screen test. The lights for your notifications come with Lifetime access, a one-time purchase with no subscription and no free trial.
 
-If you're tired of picking up your phone just to find out what buzzed, [get Loomee on Google Play](https://play.google.com/store/apps/details?id=com.repdbylove.lumio). You can start with missed calls and see how a small light fits into your day.
+If you're tired of picking up your phone just to find out what buzzed, [get Loomee on Google Play](https://clickfirst.app/go/loomee-0dc8). You can start with missed calls and see how a small light fits into your day.

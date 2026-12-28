@@ -51,7 +51,7 @@ This is the closest thing to the little blinking bulb older phones had. We make 
 
 To set it up:
 
-1. [Install Loomee from Google Play](https://play.google.com/store/apps/details?id=com.repdbylove.lumio) and open it. It needs Android 8.0 or newer, and it doesn't work on Android Go phones.
+1. [Install Loomee from Google Play](https://clickfirst.app/go/loomee-0dc8) and open it. It needs Android 8.0 or newer, and it doesn't work on Android Go phones.
 2. Allow **Notification access** and **Display over other apps**.
 3. Set battery usage to **Unrestricted**, so your phone doesn't pause the app.
 4. Tap **Check my light** to make sure the light can appear.
